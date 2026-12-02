@@ -1,0 +1,21 @@
+{
+  "name": "trabajofinal",
+  "version": "1.0.0",
+  "description": "Trabajo final del curso Backend Node",
+  "main": "index.js",
+  "scripts": {
+    "start": "index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Lucas Droege",
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "body-parser": "^2.4.0",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "firebase": "^13.3.0",
+    "jsonwebtoken": "^9.0.3"
+  }
+}
