@@ -3,6 +3,7 @@ import cors from 'cors';
 import bodyParser from 'body-parser';
 import rutasProductos from "./src/routes/products.routes.js";
 import authRouter from './src/routes/auth.routes.js';
+import 'dotenv/config';
 
 const app = express();
 app.use(cors({origin: "*"})); //Con esto ya habilito para todo tipo de solicitudes

@@ -6,7 +6,7 @@ const routes = express.Router();
 
 routes.get("/products", getAllProducts);
 routes.get("/products/:id", getProduct);
-routes.post("/products/create", authentication, create¨roduct);
+routes.post("/products/create", authentication, createProduct);
 routes.delete("/products/:id", authentication, deleteProduct)
 
 export default routes;

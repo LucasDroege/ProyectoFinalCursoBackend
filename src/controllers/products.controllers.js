@@ -1,4 +1,4 @@
-import { getAllProductsService, getProductService, createProduct } from "../services/products.services.js";
+import { getAllProductsService, getProductService, createProductServices, deleteProductServices } from "../services/products.services.js";
 
 
 export async function getAllProducts(req, res) {
@@ -54,9 +54,9 @@ export async function getProduct(req, res) {
 
 export async function createProduct(req,res) {
     const product = req.body
-    if(products){
+    if(product){
         try{
-            const newProduct = await createProductService(product);
+            const newProduct = await createProductServices(product);
             res.status(200).send({
                 message: "creacion de producto exitosa",
                 data : newProduct
@@ -77,9 +77,9 @@ export async function deleteProduct(req,res) {
     const id = req.params.id;
     if(id){
         try{
-            const idEliminado = await deleteProductService(id);
+            const idEliminado = await deleteProductServices(id);
             console.log(idEliminado)
-            if(product){
+            if(idEliminado){
                 res.send({
                     message: "Producto eliminado",
                     data: id
